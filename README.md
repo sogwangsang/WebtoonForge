@@ -30,5 +30,5 @@
 
 - 이 저장소에서 프로그램과 사용 안내는 [Releases](https://github.com/sogwangsang/WebtoonForge/releases)로 배포합니다. **Assets**에서 이름이 `win-x64-portable-singlefile.zip`으로 끝나는 파일을 받으세요.
 - ZIP에는 단일 실행 파일, 안내문, 변경 내역, 예제, 라이선스가 들어 있습니다. 첫 실행 시 내장 런타임이 Windows 임시 폴더에 풀립니다.
-- 감자꽃마을과 나눔손글씨 펜을 포함합니다. 코미카 에셋과 원고의 일부 요소를 가져올 수 있으며 외부 에셋은 직접 준비해야 합니다.
+- [감자꽃마을](https://github.com/google/fonts/blob/main/ofl/gamjaflower/OFL.txt)과 [나눔손글씨 펜](https://github.com/google/fonts/blob/main/ofl/nanumpenscript/OFL.txt)을 SIL Open Font License 1.1에 따라 포함했습니다. 각 글꼴의 저작권 표시와 라이선스 전문은 ZIP의 `licenses/HandFonts` 폴더에 있습니다.
 - 코드 서명되지 않은 개발 프리뷰입니다. 별도의 새 Windows 환경에서는 아직 검증하지 않았습니다. ZIP의 SHA-256은 [SHA256SUMS.txt](https://github.com/sogwangsang/WebtoonForge/releases/download/v0.5-preview.4/SHA256SUMS.txt)에서 확인할 수 있습니다.
